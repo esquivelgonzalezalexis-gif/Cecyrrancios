@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}Mis Cantantes Favoritos{% endblock %}
+
+{% block contenido %}
+
+<section class="introduccion">
+    <h2>🎤 Mis Cantantes Favoritos</h2>
+    <p>
+        En esta sección comparto algunos de mis cantantes
+        favoritos y la música que disfruto escuchar.
+    </p>
+</section>
+
+<section class="galeria">
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Foto 4 cantante favorita.png' %}" alt="Danna">
+        <h3>Danna</h3>
+        <p>Es una cantante y actriz mexicana que destaca por su música pop y su talento artístico.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Foto 6 cantante favorita.png' %}" alt="Ariana Grande">
+        <h3>Ariana Grande</h3>
+        <p>Es una cantante estadounidense reconocida por su potente voz y sus canciones pop.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/2 cantante favorita.png' %}" alt="Dua Lipa">
+        <h3>Dua Lipa</h3>
+        <p>Es una cantante británica conocida por sus canciones de pop y dance.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Cantante lady.jpeg' %}" alt="Lady Gaga">
+        <h3>Lady Gaga</h3>
+        <p>Es una artista reconocida por su creatividad, su voz y su estilo musical.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Cantante yaqui.jpeg' %}" alt="Selena Quintanilla">
+        <h3>Jungkook</h3>
+        <p>Es conocido como el golden Maknae porque destaca muchas seguridades como cantar,bailar y hacer deporte</p>
+    </article>
+
+</section>
+
+{% endblock %}

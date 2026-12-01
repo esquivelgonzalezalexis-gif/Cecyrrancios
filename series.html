@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}Mis Series Favoritas{% endblock %}
+
+{% block contenido %}
+
+<section class="introduccion">
+    <h2>📺 Mis Series Favoritas</h2>
+    <p>
+        En esta sección comparto algunas de las series
+        que más me gustan y que disfruto ver.
+    </p>
+</section>
+
+<section class="galeria">
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Mi suegro.jpeg' %}" alt="Dragon Ball">
+        <h3>Dragon Ball</h3>
+        <p>Una serie de anime que sigue las aventuras de Goku y sus amigos mientras enfrentan distintos desafíos.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Sailor moon.jpeg' %}" alt="Sailor Moon">
+        <h3>Sailor Moon</h3>
+        <p>Una historia sobre un grupo de jóvenes guerreras que protegen el mundo y luchan por la justicia.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/CABALLEROS .jpeg' %}" alt="Los Caballeros del Zodiaco">
+        <h3>Los Caballeros del Zodiaco</h3>
+        <p>Una serie de anime sobre guerreros que protegen a la diosa Atenea y luchan por la paz.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Merlina.jpeg' %}" alt="Wednesday">
+        <h3>Wednesday</h3>
+        <p>Una serie de misterio y fantasía que sigue las aventuras de Merlina Addams en la Academia Nunca Más.</p>
+    </article>
+
+</section>
+
+{% endblock %}

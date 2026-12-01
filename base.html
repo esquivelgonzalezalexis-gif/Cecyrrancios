@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block titulo %}Mi Mundo Favorito{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'estilos.css' %}">
+
+    <!-- DISEÑO DEL BOTÓN DE INICIO -->
+    <style>
+        .introduccion .boton-entrar {
+            display: inline-block !important;
+            background: linear-gradient(135deg, #d98b75, #b96d59) !important;
+            color: white !important;
+            text-decoration: none !important;
+            padding: 15px 32px !important;
+            border-radius: 30px !important;
+            font-size: 17px !important;
+            font-weight: bold !important;
+            margin-top: 25px !important;
+            border: 2px solid #f1c4b5 !important;
+            box-shadow: 0 5px 12px rgba(120, 70, 55, 0.25) !important;
+            transition: all 0.3s ease !important;
+        }
+
+        .introduccion .boton-entrar:hover {
+            background: #9273a9 !important;
+            color: white !important;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(100, 70, 100, 0.30) !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>♡ Mi Mundo Favorito ♡</h1>
+        <p>Mis gustos, intereses y preferencias</p>
+    </header>
+
+    <nav class="menu">
+        <a href="{% url 'cantantes' %}">Cantantes</a>
+        <a href="{% url 'peliculas' %}">Películas</a>
+        <a href="{% url 'series' %}">Series</a>
+    </nav>
+
+    <main class="contenedor">
+        {% block contenido %}
+        {% endblock %}
+    </main>
+
+    <footer class="pie">
+        <p>♡ Mi Mundo Favorito ♡</p>
+        <p>Un espacio sobre mis preferencias | 2026</p>
+    </footer>
+
+</body>
+</html>

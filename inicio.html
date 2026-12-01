@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block titulo %}Bienvenido | Mi Mundo Favorito{% endblock %}
+
+{% block contenido %}
+
+<section class="introduccion">
+
+    <h2>♡ ¡Bienvenido a Mi Mundo Favorito! ♡</h2>
+
+    <p>
+        Este es un espacio donde comparto mis gustos,
+        intereses y preferencias.
+    </p>
+
+    <p>
+        Explora mis cantantes, películas y series favoritas.
+    </p>
+
+    <a href="{% url 'cantantes' %}" class="boton-entrar">
+        Abrir Mi Mundo Favorito ♡
+    </a>
+
+</section>
+
+{% endblock %}

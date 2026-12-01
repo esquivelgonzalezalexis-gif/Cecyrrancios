@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}Mis Películas Favoritas{% endblock %}
+
+{% block contenido %}
+
+<section class="introduccion">
+    <h2>🎬 Mis Películas Favoritas</h2>
+    <p>
+        Aquí presento algunas de mis películas favoritas,
+        sus historias y los motivos por los que me gustan.
+    </p>
+</section>
+
+<section class="galeria">
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/WhatsApp Image 2026-11-19 at 9.11.29 AM.jpeg' %}" alt="Cómo entrenar a tu dragón">
+        <h3>Cómo entrenar a tu dragón</h3>
+        <p>Una historia de amistad entre Hipo y Chimuelo, que demuestra que la confianza puede superar las diferencias.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Spirit.jpeg' %}" alt="Spirit">
+        <h3>Spirit</h3>
+        <p>Una película animada sobre un caballo salvaje que representa la libertad, la valentía y la amistad.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/titanes del pacifico.jpeg' %}" alt="Titanes del Pacífico">
+        <h3>Titanes del Pacífico</h3>
+        <p>Una película de ciencia ficción en la que la humanidad lucha para proteger la Tierra de enormes criaturas.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="{% static 'imagenes/Guerreras k-pop.jpeg' %}" alt="Las guerreras K-pop">
+        <h3>Las guerreras K-pop</h3>
+        <p>Una aventura que combina música, amistad y acción con un grupo de artistas que tiene una misión especial.</p>
+    </article>
+
+</section>
+
+{% endblock %}

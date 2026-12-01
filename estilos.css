@@ -1,0 +1,396 @@
+/* =====================================
+   ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff4f1;
+    color: #493c4e;
+    min-height: 100vh;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+    background: linear-gradient(135deg, #eeb9d1, #d9c1ed);
+    text-align: center;
+    padding: 35px 15px;
+    color: #513858;
+}
+
+.encabezado h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    font-size: 16px;
+}
+
+/* =====================================
+   MENÚ DE NAVEGACIÓN
+===================================== */
+
+.menu {
+    background: #9273a9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #edbfd5;
+    color: #513858;
+}
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+    min-height: 400px;
+}
+
+/* =====================================
+   INTRODUCCIÓN
+===================================== */
+
+.introduccion {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 25px;
+    background: #f7e3ed;
+    border-radius: 18px;
+}
+
+.introduccion h2 {
+    color: #855c91;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.introduccion p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* =====================================
+   GALERÍA
+===================================== */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.tarjeta {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(100, 70, 100, 0.13);
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #f8edf3;
+    padding: 8px;
+}
+
+.tarjeta h3 {
+    color: #986d9f;
+    font-size: 20px;
+    margin: 15px 10px 10px;
+}
+
+.tarjeta p {
+    color: #514651;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie {
+    background: #9273a9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   DISEÑO RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+
+    .menu {
+        gap: 5px;
+    }
+
+    .menu a {
+        padding: 9px 12px;
+        font-size: 14px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+
+}
+
+/* =====================================
+   ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff4f1;
+    color: #493c4e;
+    min-height: 100vh;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+    background: linear-gradient(135deg, #eeb9d1, #d9c1ed);
+    text-align: center;
+    padding: 35px 15px;
+    color: #513858;
+}
+
+.encabezado h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    font-size: 16px;
+}
+
+/* =====================================
+   MENÚ DE NAVEGACIÓN
+===================================== */
+
+.menu {
+    background: #9273a9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #edbfd5;
+    color: #513858;
+}
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+    min-height: 400px;
+}
+
+/* =====================================
+   INTRODUCCIÓN
+===================================== */
+
+.introduccion {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 25px;
+    background: #f7e3ed;
+    border-radius: 18px;
+}
+
+.introduccion h2 {
+    color: #855c91;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.introduccion p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* =====================================
+   GALERÍA
+===================================== */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.tarjeta {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(100, 70, 100, 0.13);
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #f8edf3;
+    padding: 8px;
+}
+
+.tarjeta h3 {
+    color: #986d9f;
+    font-size: 20px;
+    margin: 15px 10px 10px;
+}
+
+.tarjeta p {
+    color: #514651;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie {
+    background: #9273a9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   DISEÑO RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+
+    .menu {
+        gap: 5px;
+    }
+
+    .menu a {
+        padding: 9px 12px;
+        font-size: 14px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+
+}
+
